@@ -49,7 +49,7 @@ export default function RootLayout({
       addressRegion: "Maharashtra",
       addressCountry: "IN",
     },
-    sameAs: [profile.linkedin, profile.github],
+    sameAs: [profile.linkedin],
   };
 
   return (

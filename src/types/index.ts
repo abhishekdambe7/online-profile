@@ -9,7 +9,13 @@ export type Experience = {
 
 export type Project = {
   title: string;
-  category: "Shipping" | "Fintech" | "Platform" | "Open Source" | "Enterprise SaaS";
+  category:
+    | "Shipping"
+    | "Fintech"
+    | "Platform"
+    | "Open Source"
+    | "Enterprise SaaS"
+    | "Enterprise Solutions";
   description: string;
   role: string;
   stack: string[];
